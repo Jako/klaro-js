@@ -242,6 +242,8 @@ export default class ConsentManager {
         }
 
         const elements = document.querySelectorAll("[data-name='"+service.name+"']")
+        // media elements, whose source elements were changed
+        const mediaElements = new Set()
         for(let i=0;i<elements.length;i++){
 
             const element = elements[i]
@@ -249,7 +251,8 @@ export default class ConsentManager {
             const parent = element.parentElement
             const ds = dataset(element)
             const {type, src, href} = ds
-            const attrs = ['href', 'src', 'type']
+            // srcset is set before src, so the browser selects the right image candidate directly
+            const attrs = ['href', 'srcset', 'src', 'poster', 'type']
 
             // we handle placeholder elements here...
             if (type === 'placeholder'){
@@ -337,6 +340,10 @@ export default class ConsentManager {
                 parent.removeChild(element)
             } else {
                 // all other elements (images etc.) are modified in place...
+                // a video or audio element does not select a changed source element by itself
+                const mediaSource = element.tagName === 'SOURCE' && parent && (parent.tagName === 'VIDEO' || parent.tagName === 'AUDIO')
+                const sourceState = () => element.getAttribute('src') + '|' + element.getAttribute('srcset')
+                const sourceBefore = mediaSource ? sourceState() : null
                 if (consent){
                     for(const attr of attrs){
                         const attrValue = ds[attr]
@@ -344,7 +351,9 @@ export default class ConsentManager {
                             continue
                         if (ds['original-'+attr] === undefined)
                             ds['original-'+attr] = element[attr]
-                        element[attr] = attrValue
+                        // setting an unchanged src attribute again would reload a video or audio element
+                        if (element.getAttribute(attr) !== attrValue)
+                            element[attr] = attrValue
                     }
                     if (ds.title !== undefined)
                         element.title = ds.title
@@ -364,15 +373,20 @@ export default class ConsentManager {
                         const attrValue = ds[attr]
                         if (attrValue === undefined)
                             continue
-                        if (ds['original-'+attr] !== undefined)
-                            element[attr] = ds['original-'+attr]
-                        else
+                        if (ds['original-'+attr] !== undefined){
+                            if (element.getAttribute(attr) !== ds['original-'+attr])
+                                element[attr] = ds['original-'+attr]
+                        } else
                             element.removeAttribute(attr)
                     }
                 }
                 applyDataset(ds, element)
+                if (mediaSource && sourceState() !== sourceBefore)
+                    mediaElements.add(parent)
             }
         }
+
+        mediaElements.forEach((mediaElement) => mediaElement.load())
 
     }
 
