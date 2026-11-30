@@ -55,7 +55,9 @@
     "src/**/*.ts",
     "src/**/*.jsx",
     "src/**/*.tsx",
-    "src/**/*.yml"
+    "src/**/*.yml",
+    "dist/klaro.js",
+    "dist/klaro-no-css.js"
   ],
   "homepage": "https://klaro.kiprotect.com/",
   "keywords": [
