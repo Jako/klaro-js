@@ -199,12 +199,22 @@
                 background: none;
                 cursor: pointer;
                 position: absolute;
-                top: 20px;
-                right: 20px;
+                top: 17px;
+                right: 22px;
+                padding: 4px;
+                line-height: 0;
+                @include vars.var(border-radius, border-radius);
                 z-index: 1;
 
                 svg {
                     @include vars.var(stroke, light1);
+                }
+
+                &:focus-visible {
+                    outline-width: 2px;
+                    outline-style: solid;
+                    outline-offset: 0;
+                    @include vars.var(outline-color, green1);
                 }
             }
 
