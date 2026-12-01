@@ -53,10 +53,10 @@ service:
     description: 使用此开关可启用或禁用所有服务。
     title: 启用或停用所有服务
   optOut:
-    description: 这个服务是默认加载的(但你可以选择退出)
-    title: (选择退出)
+    description: 这个服务是默认加载的（但你可以选择退出）
+    title: （选择退出）
   purpose: 目的
   purposes: 目的
   required:
     description: 这种服务是必须的
-    title: (总是需要)
+    title: （总是需要）

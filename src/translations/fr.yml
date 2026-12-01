@@ -4,7 +4,7 @@ acceptSelected: Accepter la sélection
 close: Fermer
 consentModal:
   description: Vous pouvez ici évaluer et personnaliser les services que nous aimerions
-    utiliser sur ce site. C'est vous qui décidez ! Activez ou désactivez les services
+    utiliser sur ce site. C’est vous qui décidez ! Activez ou désactivez les services
     comme bon vous semble.
   privacyPolicy:
     name: politique de confidentialité
@@ -13,21 +13,21 @@ consentModal:
 consentNotice:
   changeDescription: Il y a eu des changements depuis votre dernière visite, veuillez
     renouveler votre consentement.
-  description: Bonjour ! Pourrions-nous activer des services supplémentaires pour
+  description: Bonjour ! Pourrions-nous activer des services supplémentaires pour
     {purposes}? Vous pouvez toujours modifier ou retirer votre consentement plus tard.
   imprint:
     name: mentions légales
   learnMore: Laissez-moi choisir
   privacyPolicy:
     name: politique de confidentialité
-  testing: Mode test !
+  testing: Mode test !
 contextualConsent:
   acceptAlways: Toujours
   acceptOnce: Oui
   description: Vous souhaitez charger un contenu externe fourni par {title}?
 decline: Je refuse
-ok: C'est bon.
-poweredBy: Réalisé avec Klaro !
+ok: C’est bon.
+poweredBy: Réalisé avec Klaro !
 privacyPolicy:
   name: politique de confidentialité
   text: Pour en savoir plus, veuillez lire notre {privacyPolicy}.
@@ -52,7 +52,7 @@ purposes:
       qui pourraient vous intéresser.
     title: Marketing
   performance:
-    description: 'Ces services traitent les informations personnelles afin d''optimiser
+    description: 'Ces services traitent les informations personnelles afin d’optimiser
       le service que ce site Web offre.
 
       '
