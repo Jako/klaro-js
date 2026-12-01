@@ -1,7 +1,7 @@
 decline: Odmítnout
 privacyPolicy:
     name: zásady ochrany soukromí
-    text: Pro další informace si přečtete naše <tr-hint v="privacy policy">{privacyPolicy}</tr-hint>.
+    text: Pro další informace si přečtete naše {privacyPolicy}.
 consentModal:
     title: Služby, které bychom rádi využili
     description: Zde můžete posoudit a přizpůsobit služby, které bychom rádi na tomto webu používali. Máte to pod kontrolou! Povolte nebo zakažte služby, jak uznáte za vhodné.
@@ -27,8 +27,8 @@ purposes:
         description: V rámci těchto služeb jsou zpracovávány osobní údaje, aby vám zobrazovaly personalizované nebo zájmově orientované reklamy.
 purposeItem:
     # we give some additional context for the translation API so it can pick the right word
-    service: Jednoduchá služba <tr-snip></tr-snip> , kterou nainstaluji do svého počítače.
-    services: Několik jednoduchých služeb <tr-snip></tr-snip> , které nainstaluji do svého počítače.
+    service: služba
+    services: služby
 ok|capitalize: To je v pořádku
 save: uložit
 decline|capitalize: Nepřijímám
@@ -45,8 +45,8 @@ service:
     required:
         title: (vždy vyžadováno)
         description: Tato služba je vždy vyžadována
-    purposes: Zpracování  pro účely <tr-snip></tr-snip>
-    purpose: Zpracování pro účely <tr-snip></tr-snip>
+    purposes: Účely
+    purpose: Účel
 poweredBy: Realizováno pomocí Klaro!
 contextualConsent:
     description: Chcete načíst externí obsah dodávaný prostřednictvím {title}?
