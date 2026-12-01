@@ -9,6 +9,7 @@ import subprocess
 
 wd = os.path.abspath(os.path.dirname(os.path.dirname(__file__)))
 package_path = os.path.join(wd, "package.json")
+package_lock_path = os.path.join(wd, "package-lock.json")
 releases_yml_path = os.path.join(wd, "releases.yml")
 releases_json_path = os.path.join(wd, "releases.json")
 
@@ -31,6 +32,16 @@ def hash_file(filename, methods=[hashlib.sha256]):
             # a bit hacky but it works...
             d[method.__name__.split("_")[1]] = base64.b64encode(method(c).digest()).decode("ascii")
     return d
+
+def update_package_lock(version):
+    # only the version changes, the order of the keys is kept as npm writes it
+    with open(package_lock_path, encoding="utf-8") as input_file:
+        lock = json.load(input_file)
+    lock["version"] = version
+    lock["packages"][""]["version"] = version
+    with open(package_lock_path, "w", encoding="utf-8") as output_file:
+        json.dump(lock, output_file, indent=2, ensure_ascii=False)
+        output_file.write("\n")
 
 if __name__ == '__main__':
     if len(sys.argv) == 1:
@@ -108,6 +119,7 @@ if __name__ == '__main__':
     config['version'] = v
     with open(package_path, 'w') as output_file:
         json.dump(config, output_file, indent=2, sort_keys=True)
+    update_package_lock(v)
 
     subprocess.check_output(["git", "add", "."], cwd=wd)
     subprocess.check_output(["git", "commit", "-m", f"v{v}"], cwd=wd)
