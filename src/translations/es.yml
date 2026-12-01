@@ -42,7 +42,7 @@ purposes:
   functional:
     description: Estos servicios son esenciales para el correcto funcionamiento de
       este sitio web. No puede desactivarlos ya que la página no funcionaría correctamente.
-    title: Prestación de servicios
+    title: Obligatorio
   marketing:
     description: Estos servicios procesan información personal para mostrarle contenido
       relevante sobre productos, servicios o temas que puedan interesarle.

@@ -1,6 +1,6 @@
 # Warning, this file is partially automatically generated!
 acceptAll: Accepter tout
-acceptSelected: Accepter sélectionné
+acceptSelected: Accepter la sélection
 close: Fermer
 consentModal:
   description: Vous pouvez ici évaluer et personnaliser les services que nous aimerions
@@ -45,7 +45,7 @@ purposes:
       autrement.
 
       '
-    title: Prestation de services
+    title: Obligatoire
   marketing:
     description: Ces services traitent les informations personnelles afin de vous
       présenter un contenu pertinent sur les produits, les services ou les sujets
@@ -65,8 +65,8 @@ service:
   optOut:
     description: Ce service est chargé par défaut (mais vous pouvez le désactiver)
     title: (opt-out)
-  purpose: Objet
-  purposes: Fins
+  purpose: Finalité
+  purposes: Finalités
   required:
     description: Ce service est toujours nécessaire
     title: (toujours requis)

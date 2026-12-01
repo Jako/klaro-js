@@ -2,8 +2,8 @@ acceptAll: Acceptera alla
 acceptSelected: Acceptera markerat
 service:
     disableAll:
-        description: Använd detta reglage för att aktivera/avaktivera samtliga appar.
-        title: Ändra för alla appar
+        description: Använd detta reglage för att aktivera/avaktivera samtliga tjänster.
+        title: Ändra för alla tjänster
     optOut:
         description:
             Den här appen laddas som standardinställning (men du kan avaktivera
@@ -16,11 +16,11 @@ service:
         title: (Krävs alltid)
 close: Stäng
 consentModal:
-    description: Här kan du se och anpassa vilken information vi samlar om dig.
+    description: Den här webbplatsen använder tjänster för att ge dig en optimal upplevelse. Det omfattar tjänster som är nödvändiga för webbplatsens drift och säkerhet, samt tjänster som används för andra ändamål. Du kan själv bestämma vilka tjänster du vill tillåta. Mer information finns i vår sekretesspolicy.
     privacyPolicy:
         name: Integritetspolicy
         text: För att veta mer, läs vår {privacyPolicy}.
-    title: Information som vi samlar
+    title: Tjänster som vi vill använda
 consentNotice:
     changeDescription:
         Det har skett förändringar sedan ditt senaste besök, var god

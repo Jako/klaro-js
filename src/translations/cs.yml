@@ -1,3 +1,4 @@
+decline: Odmítnout
 privacyPolicy:
     name: zásady ochrany soukromí
     text: Pro další informace si přečtete naše <tr-hint v="privacy policy">{privacyPolicy}</tr-hint>.

@@ -2,8 +2,8 @@ acceptAll: Tillad alle
 acceptSelected: Tillad udvalgte
 service:
     disableAll:
-        description: Brug denne kontakt til at aktivere/deaktivere alle apps.
-        title: Aktiver/deaktiver alle applikatione
+        description: Brug denne kontakt til at aktivere/deaktivere alle tjenester.
+        title: Aktiver/deaktiver alle tjenester
     optOut:
         description: Denne applikation indlæses som standard (men du kan deaktivere den)
         title: Opt-Out
@@ -14,11 +14,11 @@ service:
         title: (Altid nødvendig)
 close: Luk
 consentModal:
-    description: Her kan du se og ændre, hvilke informationer vi gemmer om dig.
+    description: Dette websted bruger tjenester for at give dig en optimal oplevelse. Det omfatter tjenester, der er nødvendige for webstedets drift og sikkerhed, samt tjenester, der bruges til andre formål. Du kan selv bestemme, hvilke tjenester du vil tillade. Læs mere i vores privatlivspolitik.
     privacyPolicy:
         name: Flere informationer finde du under {privacyPolicy}
         text: databeskyttelseserklæring.
-    title: Informationer, som vi gemmer
+    title: Tjenester, vi gerne vil bruge
 consentNotice:
     changeDescription: Der har været ændringer siden dit sidste besøg. Opdater dit valg.
     description:

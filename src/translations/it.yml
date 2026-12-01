@@ -1,6 +1,6 @@
 # Warning, this file is partially automatically generated!
-acceptAll: Accettare tutti
-acceptSelected: Accettare selezionato
+acceptAll: Accetta tutti
+acceptSelected: Accetta selezionati
 close: Chiudi
 consentModal:
   description: Qui può valutare e personalizzare i servizi che vorremmo utilizzare
@@ -25,7 +25,7 @@ contextualConsent:
   acceptAlways: Sempre
   acceptOnce: Sì
   description: Vuole caricare contenuti esterni forniti da {title}?
-decline: Rifiuto
+decline: Rifiuta
 ok: Va bene così
 poweredBy: Realizzato con Klaro!
 privacyPolicy:
