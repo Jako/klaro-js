@@ -1,6 +1,238 @@
 [
   {
     "changelog": {
+      "de": "- Neue Mindestversionen der Browser: Chrome 80, Edge 80, Firefox 78, Safari 14 und iOS 14. \u00c4ltere Browser werden nicht mehr unterst\u00fctzt.\n- Preact wurde auf Version 11 aktualisiert, ebenso die Build-Werkzeuge. Zum Bauen wird Node 22.18+ oder 24.11+ ben\u00f6tigt.\n- Neu gestaltete Fokusrahmen f\u00fcr Schalter, Links, Schaltfl\u00e4chen und den Hinweisdialog.\n- Der Pfeil in den Links zum Aufklappen der Dienste vergr\u00f6\u00dfert den Fokusrahmen nicht mehr.\n- Links zur Datenschutzerkl\u00e4rung und zu Klaro im Dialog verwenden zus\u00e4tzlich `noreferrer`.\n- Falsche und veraltete \u00dcbersetzungen wurden korrigiert.\n- Sichtbare Hilfs-Tags der \u00dcbersetzung in den tschechischen und ungarischen Texten wurden entfernt.\n",
+      "en": "- New minimum browser versions: Chrome 80, Edge 80, Firefox 78, Safari 14 and iOS 14. Older browsers are no longer supported.\n- Updated Preact to version 11 and the build tools. Building requires Node 22.18+ or 24.11+.\n- Restyled the focus rings of switches, links, buttons and the notice dialog.\n- The arrow in the links that expand the services no longer enlarges the focus ring.\n- The privacy policy and Klaro links in the modal now also use `noreferrer`.\n- Fixed wrong and outdated translations.\n- Removed visible translation helper tags from the Czech and Hungarian texts.\n"
+    },
+    "date": "2026-12-01",
+    "files": [
+      {
+        "name": "cm.js",
+        "sha384": "sgrDJLYtM32CCbH0elHsuN1IHN0kdhJDU1sYXrCEw1oJWYHS3dX1TEsgppUiN4p2"
+      },
+      {
+        "name": "translations.js",
+        "sha384": "+2XeJYW4+2UY8FA+uHJ+Gzt93GrTpHX32oiuNxQNLvrEHrIjaWT4VNA7LACznp+z"
+      },
+      {
+        "name": "ide.min.css",
+        "sha384": "FYqU/62jxyYC2kNKczYoqVZ1CGxkWyB11pYDC9/Wuuo9sBcm2ilA/SmniqbbNNsW"
+      },
+      {
+        "name": "ide-no-css.js",
+        "sha384": "lzGrJJ0dnoR9dQcrI05nXzqXNFP5Yrtc/fw70rcMowWxppTavo75pzkx6oay8Xht"
+      },
+      {
+        "name": "cm-no-css.js",
+        "sha384": "sgrDJLYtM32CCbH0elHsuN1IHN0kdhJDU1sYXrCEw1oJWYHS3dX1TEsgppUiN4p2"
+      },
+      {
+        "name": "klaro-no-css.js",
+        "sha384": "TtdMZQu5y8wRH3WvN2gLgC5sHeIqhv7J2OnjUrDvRrQJ8LAT0ooUtl3yOQJD+fnD"
+      },
+      {
+        "name": "klaro.min.css",
+        "sha384": "7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ"
+      },
+      {
+        "name": "klaro.js",
+        "sha384": "iFos7iLALet4CnyLjzQRfqY4CeWUK9Xt4CdfHoM4rihRuQT+IzAfdDVMPYVIMKKP"
+      },
+      {
+        "name": "ide.css",
+        "sha384": "FYqU/62jxyYC2kNKczYoqVZ1CGxkWyB11pYDC9/Wuuo9sBcm2ilA/SmniqbbNNsW"
+      },
+      {
+        "name": "klaro.css",
+        "sha384": "7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ"
+      },
+      {
+        "name": "klaro-no-translations-no-css.js",
+        "sha384": "MdUzWKozkSnjAB10Igag9eqYJMS7mGCOtF0fIMAt/zUej7XDaD37b0dH1t2KHGMi"
+      },
+      {
+        "name": "klaro-no-translations.css",
+        "sha384": "7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ"
+      },
+      {
+        "name": "klaro-no-translations.min.css",
+        "sha384": "7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ"
+      },
+      {
+        "name": "ide.js",
+        "sha384": "/C3PGSxw1QGQP4KD1Wi+PP4RTYfsojyzFbhY9X8Hk03RHIxmH+v5O+DAT8JtR7vw"
+      },
+      {
+        "name": "klaro-no-translations.js",
+        "sha384": "zz8BOb5Alx+fuafZ/zqroeMpUROq2f8LsOgi1wP+FqcxbIhnqNokq6z/Gx809d+k"
+      },
+      {
+        "name": "translations-no-css.js",
+        "sha384": "+2XeJYW4+2UY8FA+uHJ+Gzt93GrTpHX32oiuNxQNLvrEHrIjaWT4VNA7LACznp+z"
+      }
+    ],
+    "tags": [
+      "improvements"
+    ],
+    "version": "0.7.25"
+  },
+  {
+    "changelog": {
+      "de": "- Das npm-Paket enth\u00e4lt nun die Dateien `dist/klaro.js` und `dist/klaro-no-css.js`.\n",
+      "en": "- The npm package now contains the files `dist/klaro.js` and `dist/klaro-no-css.js`.\n"
+    },
+    "date": "2026-11-30",
+    "files": [
+      {
+        "name": "cm-no-css.js",
+        "sha384": "avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm"
+      },
+      {
+        "name": "cm.js",
+        "sha384": "avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm"
+      },
+      {
+        "name": "ide-no-css.js",
+        "sha384": "PRGoeA1qfYCjDrjdpRFhcR3AbIRUrdWC4kbbx37nw1JAozkON+h5K46TeNwv9xt3"
+      },
+      {
+        "name": "ide.css",
+        "sha384": "VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S"
+      },
+      {
+        "name": "ide.js",
+        "sha384": "D0xJoft5Jdzmyc6b97OG7k2aYg8rQOPJrQbhCEe5OKkg/yJYlH6Lt0nLjckKZLEf"
+      },
+      {
+        "name": "ide.min.css",
+        "sha384": "VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S"
+      },
+      {
+        "name": "klaro-no-css.js",
+        "sha384": "fOyWV5KXrGWUPyCisR7MwZ9QpYEguRIHBvdfjT4Cc+l3wjClflgBqnUMOywj7IdW"
+      },
+      {
+        "name": "klaro-no-translations-no-css.js",
+        "sha384": "zON4Ied7CG3xz0ckkJklVbJ21Kysy5kyl1LUiXKXdEbHsVmNTTmKbtx0T8zpcY5M"
+      },
+      {
+        "name": "klaro-no-translations.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "klaro-no-translations.js",
+        "sha384": "AYUVzH/K3KddtDChsbVfDqGB7N525pash95zPfiNf0smMAtPSCL+uMCLgmnuc5oe"
+      },
+      {
+        "name": "klaro-no-translations.min.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "klaro.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "klaro.js",
+        "sha384": "hTpdGk/s67ThEyJJsUesvfuqgwya1QzMPQI0yqVb1Cot3qCzHDQUIMt+5Ck1dPn1"
+      },
+      {
+        "name": "klaro.min.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "translations-no-css.js",
+        "sha384": "pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1"
+      },
+      {
+        "name": "translations.js",
+        "sha384": "pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1"
+      }
+    ],
+    "tags": [
+      "improvements"
+    ],
+    "version": "0.7.24"
+  },
+  {
+    "changelog": {
+      "de": "- Einwilligung f\u00fcr `video`- und `audio`-Elemente: Die Attribute `srcset` und `poster` werden wiederhergestellt und Medienelemente mit ge\u00e4nderten Quellen neu geladen.\n- Skripte behalten beim Aktivieren ihr `nonce`-Attribut.\n- Eine CSP-Verletzung durch `style`-Attribute wurde behoben.\n- Kontextbezogene Einwilligungshinweise ber\u00fccksichtigen die Option `optOut`.\n- Das `body`-Element erh\u00e4lt die Klasse `klaro-modal-open`, solange der Dialog ge\u00f6ffnet ist.\n- Das `aria-label` des Hinweises bei ausgeblendetem Titel wurde korrigiert.\n- Der Autofokus des Hinweises mit der Option `autoFocus` wurde korrigiert.\n- Der Build `klaro-no-translations.js` enth\u00e4lt nicht mehr alle \u00dcbersetzungen und wird als `klaro` exportiert.\n- Die Stile des als Dialog angezeigten Hinweises wurden korrigiert.\n- Die tschechischen und griechischen \u00dcbersetzungen wurden korrigiert.\n- Die ungarische \u00dcbersetzung wurde aktualisiert.\n- Die Build-Abh\u00e4ngigkeiten wurden aktualisiert.\n",
+      "en": "- Consent for `video` and `audio` elements: the `srcset` and `poster` attributes are restored, and media elements with changed sources are reloaded.\n- Scripts keep their `nonce` attribute when they are activated.\n- Fixed a CSP violation caused by `style` attributes.\n- Contextual consent notices respect the `optOut` option.\n- The `body` element gets the class `klaro-modal-open` while the modal is open.\n- Fixed the `aria-label` of the notice when its title is hidden.\n- Fixed the autofocus of the notice with the `autoFocus` option.\n- The build `klaro-no-translations.js` no longer contains all translations and is exported as `klaro`.\n- Fixed the styles of the notice shown as a modal.\n- Fixed the Czech and Greek translations.\n- Updated the Hungarian translation.\n- Updated the build dependencies.\n"
+    },
+    "date": "2026-11-30",
+    "files": [
+      {
+        "name": "cm-no-css.js",
+        "sha384": "avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm"
+      },
+      {
+        "name": "cm.js",
+        "sha384": "avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm"
+      },
+      {
+        "name": "ide-no-css.js",
+        "sha384": "PRGoeA1qfYCjDrjdpRFhcR3AbIRUrdWC4kbbx37nw1JAozkON+h5K46TeNwv9xt3"
+      },
+      {
+        "name": "ide.css",
+        "sha384": "VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S"
+      },
+      {
+        "name": "ide.js",
+        "sha384": "D0xJoft5Jdzmyc6b97OG7k2aYg8rQOPJrQbhCEe5OKkg/yJYlH6Lt0nLjckKZLEf"
+      },
+      {
+        "name": "ide.min.css",
+        "sha384": "VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S"
+      },
+      {
+        "name": "klaro-no-css.js",
+        "sha384": "fOyWV5KXrGWUPyCisR7MwZ9QpYEguRIHBvdfjT4Cc+l3wjClflgBqnUMOywj7IdW"
+      },
+      {
+        "name": "klaro-no-translations-no-css.js",
+        "sha384": "zON4Ied7CG3xz0ckkJklVbJ21Kysy5kyl1LUiXKXdEbHsVmNTTmKbtx0T8zpcY5M"
+      },
+      {
+        "name": "klaro-no-translations.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "klaro-no-translations.js",
+        "sha384": "AYUVzH/K3KddtDChsbVfDqGB7N525pash95zPfiNf0smMAtPSCL+uMCLgmnuc5oe"
+      },
+      {
+        "name": "klaro-no-translations.min.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "klaro.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "klaro.js",
+        "sha384": "hTpdGk/s67ThEyJJsUesvfuqgwya1QzMPQI0yqVb1Cot3qCzHDQUIMt+5Ck1dPn1"
+      },
+      {
+        "name": "klaro.min.css",
+        "sha384": "lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc"
+      },
+      {
+        "name": "translations-no-css.js",
+        "sha384": "pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1"
+      },
+      {
+        "name": "translations.js",
+        "sha384": "pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1"
+      }
+    ],
+    "tags": [
+      "improvements",
+      "bugfixes"
+    ],
+    "version": "0.7.23"
+  },
+  {
+    "changelog": {
       "de": "- Die Autofokus-Eigenschaft wird nur bei Aktivierung der entsprechenden Option `autoFocus` genutzt.\n",
       "en": "- The autofocus will only be enabled when using the `autoFocus` option.\n"
     },

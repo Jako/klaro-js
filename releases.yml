@@ -1,4 +1,167 @@
 - changelog:
+    de: |
+      - Neue Mindestversionen der Browser: Chrome 80, Edge 80, Firefox 78, Safari 14 und iOS 14. Ältere Browser werden nicht mehr unterstützt.
+      - Preact wurde auf Version 11 aktualisiert, ebenso die Build-Werkzeuge. Zum Bauen wird Node 22.18+ oder 24.11+ benötigt.
+      - Neu gestaltete Fokusrahmen für Schalter, Links, Schaltflächen und den Hinweisdialog.
+      - Der Pfeil in den Links zum Aufklappen der Dienste vergrößert den Fokusrahmen nicht mehr.
+      - Links zur Datenschutzerklärung und zu Klaro im Dialog verwenden zusätzlich `noreferrer`.
+      - Falsche und veraltete Übersetzungen wurden korrigiert.
+      - Sichtbare Hilfs-Tags der Übersetzung in den tschechischen und ungarischen Texten wurden entfernt.
+    en: |
+      - New minimum browser versions: Chrome 80, Edge 80, Firefox 78, Safari 14 and iOS 14. Older browsers are no longer supported.
+      - Updated Preact to version 11 and the build tools. Building requires Node 22.18+ or 24.11+.
+      - Restyled the focus rings of switches, links, buttons and the notice dialog.
+      - The arrow in the links that expand the services no longer enlarges the focus ring.
+      - The privacy policy and Klaro links in the modal now also use `noreferrer`.
+      - Fixed wrong and outdated translations.
+      - Removed visible translation helper tags from the Czech and Hungarian texts.
+  date: '2026-12-01'
+  files:
+  - name: cm.js
+    sha384: sgrDJLYtM32CCbH0elHsuN1IHN0kdhJDU1sYXrCEw1oJWYHS3dX1TEsgppUiN4p2
+  - name: translations.js
+    sha384: +2XeJYW4+2UY8FA+uHJ+Gzt93GrTpHX32oiuNxQNLvrEHrIjaWT4VNA7LACznp+z
+  - name: ide.min.css
+    sha384: FYqU/62jxyYC2kNKczYoqVZ1CGxkWyB11pYDC9/Wuuo9sBcm2ilA/SmniqbbNNsW
+  - name: ide-no-css.js
+    sha384: lzGrJJ0dnoR9dQcrI05nXzqXNFP5Yrtc/fw70rcMowWxppTavo75pzkx6oay8Xht
+  - name: cm-no-css.js
+    sha384: sgrDJLYtM32CCbH0elHsuN1IHN0kdhJDU1sYXrCEw1oJWYHS3dX1TEsgppUiN4p2
+  - name: klaro-no-css.js
+    sha384: TtdMZQu5y8wRH3WvN2gLgC5sHeIqhv7J2OnjUrDvRrQJ8LAT0ooUtl3yOQJD+fnD
+  - name: klaro.min.css
+    sha384: 7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ
+  - name: klaro.js
+    sha384: iFos7iLALet4CnyLjzQRfqY4CeWUK9Xt4CdfHoM4rihRuQT+IzAfdDVMPYVIMKKP
+  - name: ide.css
+    sha384: FYqU/62jxyYC2kNKczYoqVZ1CGxkWyB11pYDC9/Wuuo9sBcm2ilA/SmniqbbNNsW
+  - name: klaro.css
+    sha384: 7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ
+  - name: klaro-no-translations-no-css.js
+    sha384: MdUzWKozkSnjAB10Igag9eqYJMS7mGCOtF0fIMAt/zUej7XDaD37b0dH1t2KHGMi
+  - name: klaro-no-translations.css
+    sha384: 7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ
+  - name: klaro-no-translations.min.css
+    sha384: 7KRyE+TumeDvZ4zH7T0iEcweVG3E/Er50tqIrRWZED7mX9ZsG/irVqvHT8VPFMfJ
+  - name: ide.js
+    sha384: /C3PGSxw1QGQP4KD1Wi+PP4RTYfsojyzFbhY9X8Hk03RHIxmH+v5O+DAT8JtR7vw
+  - name: klaro-no-translations.js
+    sha384: zz8BOb5Alx+fuafZ/zqroeMpUROq2f8LsOgi1wP+FqcxbIhnqNokq6z/Gx809d+k
+  - name: translations-no-css.js
+    sha384: +2XeJYW4+2UY8FA+uHJ+Gzt93GrTpHX32oiuNxQNLvrEHrIjaWT4VNA7LACznp+z
+  tags:
+  - improvements
+  version: 0.7.25
+- changelog:
+    de: '- Das npm-Paket enthält nun die Dateien `dist/klaro.js` und `dist/klaro-no-css.js`.
+
+      '
+    en: '- The npm package now contains the files `dist/klaro.js` and `dist/klaro-no-css.js`.
+
+      '
+  date: '2026-11-30'
+  files:
+  - name: cm-no-css.js
+    sha384: avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm
+  - name: cm.js
+    sha384: avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm
+  - name: ide-no-css.js
+    sha384: PRGoeA1qfYCjDrjdpRFhcR3AbIRUrdWC4kbbx37nw1JAozkON+h5K46TeNwv9xt3
+  - name: ide.css
+    sha384: VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S
+  - name: ide.js
+    sha384: D0xJoft5Jdzmyc6b97OG7k2aYg8rQOPJrQbhCEe5OKkg/yJYlH6Lt0nLjckKZLEf
+  - name: ide.min.css
+    sha384: VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S
+  - name: klaro-no-css.js
+    sha384: fOyWV5KXrGWUPyCisR7MwZ9QpYEguRIHBvdfjT4Cc+l3wjClflgBqnUMOywj7IdW
+  - name: klaro-no-translations-no-css.js
+    sha384: zON4Ied7CG3xz0ckkJklVbJ21Kysy5kyl1LUiXKXdEbHsVmNTTmKbtx0T8zpcY5M
+  - name: klaro-no-translations.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: klaro-no-translations.js
+    sha384: AYUVzH/K3KddtDChsbVfDqGB7N525pash95zPfiNf0smMAtPSCL+uMCLgmnuc5oe
+  - name: klaro-no-translations.min.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: klaro.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: klaro.js
+    sha384: hTpdGk/s67ThEyJJsUesvfuqgwya1QzMPQI0yqVb1Cot3qCzHDQUIMt+5Ck1dPn1
+  - name: klaro.min.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: translations-no-css.js
+    sha384: pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1
+  - name: translations.js
+    sha384: pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1
+  tags:
+  - improvements
+  version: 0.7.24
+- changelog:
+    de: |
+      - Einwilligung für `video`- und `audio`-Elemente: Die Attribute `srcset` und `poster` werden wiederhergestellt und Medienelemente mit geänderten Quellen neu geladen.
+      - Skripte behalten beim Aktivieren ihr `nonce`-Attribut.
+      - Eine CSP-Verletzung durch `style`-Attribute wurde behoben.
+      - Kontextbezogene Einwilligungshinweise berücksichtigen die Option `optOut`.
+      - Das `body`-Element erhält die Klasse `klaro-modal-open`, solange der Dialog geöffnet ist.
+      - Das `aria-label` des Hinweises bei ausgeblendetem Titel wurde korrigiert.
+      - Der Autofokus des Hinweises mit der Option `autoFocus` wurde korrigiert.
+      - Der Build `klaro-no-translations.js` enthält nicht mehr alle Übersetzungen und wird als `klaro` exportiert.
+      - Die Stile des als Dialog angezeigten Hinweises wurden korrigiert.
+      - Die tschechischen und griechischen Übersetzungen wurden korrigiert.
+      - Die ungarische Übersetzung wurde aktualisiert.
+      - Die Build-Abhängigkeiten wurden aktualisiert.
+    en: |
+      - Consent for `video` and `audio` elements: the `srcset` and `poster` attributes are restored, and media elements with changed sources are reloaded.
+      - Scripts keep their `nonce` attribute when they are activated.
+      - Fixed a CSP violation caused by `style` attributes.
+      - Contextual consent notices respect the `optOut` option.
+      - The `body` element gets the class `klaro-modal-open` while the modal is open.
+      - Fixed the `aria-label` of the notice when its title is hidden.
+      - Fixed the autofocus of the notice with the `autoFocus` option.
+      - The build `klaro-no-translations.js` no longer contains all translations and is exported as `klaro`.
+      - Fixed the styles of the notice shown as a modal.
+      - Fixed the Czech and Greek translations.
+      - Updated the Hungarian translation.
+      - Updated the build dependencies.
+  date: '2026-11-30'
+  files:
+  - name: cm-no-css.js
+    sha384: avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm
+  - name: cm.js
+    sha384: avdcGzUC1Hd1zx1UsWIwVPejdspRxGbqRydtYqDkuqNXjIzTaXWPx9LWbdyuXkrm
+  - name: ide-no-css.js
+    sha384: PRGoeA1qfYCjDrjdpRFhcR3AbIRUrdWC4kbbx37nw1JAozkON+h5K46TeNwv9xt3
+  - name: ide.css
+    sha384: VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S
+  - name: ide.js
+    sha384: D0xJoft5Jdzmyc6b97OG7k2aYg8rQOPJrQbhCEe5OKkg/yJYlH6Lt0nLjckKZLEf
+  - name: ide.min.css
+    sha384: VH/jAETyiybxGSCwluhHbFsZcx2p20Yg3TGAnTdOKUp8E8UmjOwAW81/rksiZ57S
+  - name: klaro-no-css.js
+    sha384: fOyWV5KXrGWUPyCisR7MwZ9QpYEguRIHBvdfjT4Cc+l3wjClflgBqnUMOywj7IdW
+  - name: klaro-no-translations-no-css.js
+    sha384: zON4Ied7CG3xz0ckkJklVbJ21Kysy5kyl1LUiXKXdEbHsVmNTTmKbtx0T8zpcY5M
+  - name: klaro-no-translations.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: klaro-no-translations.js
+    sha384: AYUVzH/K3KddtDChsbVfDqGB7N525pash95zPfiNf0smMAtPSCL+uMCLgmnuc5oe
+  - name: klaro-no-translations.min.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: klaro.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: klaro.js
+    sha384: hTpdGk/s67ThEyJJsUesvfuqgwya1QzMPQI0yqVb1Cot3qCzHDQUIMt+5Ck1dPn1
+  - name: klaro.min.css
+    sha384: lTK6k8+5CxH93BGTK5CykCV0hxjyn3reUnT3TwDsEmToEh+x+1pH78BnbYsnyfHc
+  - name: translations-no-css.js
+    sha384: pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1
+  - name: translations.js
+    sha384: pbykpQ1cWKR3S+sr8S7z0LnLPOLf9a2iyPctb96hB7Qi0taRW6j60oq+vYBloiF1
+  tags:
+  - improvements
+  - bugfixes
+  version: 0.7.23
+- changelog:
     de: '- Die Autofokus-Eigenschaft wird nur bei Aktivierung der entsprechenden Option
       `autoFocus` genutzt.
 
