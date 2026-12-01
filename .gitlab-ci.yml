@@ -1,4 +1,4 @@
-image: node:21.3.0
+image: node:24
 
 # Cache modules in between jobs
 cache:
