@@ -34,6 +34,14 @@
         a {
             @include vars.var(color, green1);
             text-decoration: none;
+
+            &:focus-visible {
+                outline-width: 2px;
+                outline-style: solid;
+                outline-offset: 2px;
+                @include vars.var(border-radius, border-radius);
+                @include vars.var(outline-color, green1);
+            }
         }
 
         p,
@@ -87,22 +95,41 @@
                 opacity: 0.5;
             }
 
+            &:focus-visible {
+                outline-width: 2px;
+                outline-style: solid;
+                outline-offset: 2px;
+                @include vars.var(outline-color, dark2);
+            }
+
             &.cm-btn-close {
                 @include vars.var(background-color, light2);
+                @include vars.var(outline-color, light2);
             }
 
             &.cm-btn-success {
                 @include vars.var(background-color, green1);
+                @include vars.var(outline-color, green1);
             }
 
             &.cm-btn-success-var {
                 @include vars.var(background-color, green2);
+                @include vars.var(outline-color, green2);
             }
 
             &.cm-btn-info {
                 @include vars.var(background-color, blue1);
+                @include vars.var(outline-color, blue1);
             }
         }
+    }
+
+    /* the notice dialog itself can be focused, draw its ring inside the box */
+    .cookie-notice:focus-visible {
+        outline-width: 2px;
+        outline-style: solid;
+        outline-offset: -5px;
+        @include vars.var(outline-color, green1);
     }
 
     .context-notice {
@@ -283,6 +310,11 @@
                         .cm-services {
                             .cm-caret {
                                 @include vars.var(color, light3);
+
+                                /* keep the arrow as high as the link text, so the focus ring is even */
+                                a span {
+                                    display: inline;
+                                }
                             }
 
                             .cm-content {

@@ -155,6 +155,19 @@
         5px 5px 10px 0 rgba(125, 125, 125, 0.19);
 }
 
+.cm-list-input:focus-visible + .cm-list-label .slider,
+.cm-list-label:focus-visible .slider {
+    outline-width: 2px;
+    outline-style: solid;
+    outline-offset: 2px;
+    @include vars.var(outline-color, green1);
+}
+
+/* required services: the label is focused, show the ring on its switch only */
+.cm-list-label:focus-visible {
+    outline: none;
+}
+
 .cm-list-input:checked + .cm-list-label .slider::before {
     -webkit-transform: translateX(20px);
     -ms-transform: translateX(20px);
